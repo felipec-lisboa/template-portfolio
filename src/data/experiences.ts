@@ -2,82 +2,42 @@ import type { Experience } from "@/lib/types";
 
 export const experiences: Experience[] = [
   {
-    organization: "Banco Inter",
-    role: { pt: "Analista de Dados | Customer Care", en: "Data Analyst | Customer Care" },
-    period: { pt: "Nov 2025 – Presente", en: "Nov 2025 – Present" },
-    current: true,
+    organization: "Elas++",
+    role: {
+      pt: "Membro de Projeto de Extensão Universitária",
+      en: "University Outreach Program Member",
+    },
+    period: {
+      pt: "Aug 2025 – Presente",
+      en: "Aug 2025 – Present",
+    },
     description: {
       pt: [
-        "Atuação em Data Analytics na área de Customer Care de um dos maiores bancos digitais do Brasil.",
-        "Desenvolvimento de pipelines de dados, automações com IA e soluções analíticas em escala.",
-        "Transformação de dados brutos em insights acionáveis para times de produto e operações.",
+        "O Elas++ é um programa de extensão comunitária universitária que visa incentivar mais mulheres a seguirem carreiras em tecnologia e ciência da computação em Belo Horizonte e região. Como integrante do projeto, participo de palestras, oficinas e atividades sociais focadas em levar conhecimento e conteúdo educacional para fora do ambiente acadêmico. Por meio dessas vivências, desenvolvi minhas habilidades de comunicação, trabalho em equipe e relacionamento interpessoal.",
       ],
       en: [
-        "Working in Data Analytics for the Customer Care area of one of Brazil's largest digital banks.",
-        "Building data pipelines, AI-driven automations and analytical solutions at scale.",
-        "Turning raw data into actionable insights for product and operations teams.",
+        "Elas++ is a university community outreach program that aims to encourage more women to pursue careers in technology and computer science in Belo Horizonte and the surrounding region. As a member of the project, I have participated in lectures, workshops, and social activities focused on bringing knowledge and educational content to people outside the academic environment. Through these experiences, I have developed my communication, teamwork, and interpersonal skills.",
       ],
     },
-    stack: ["Python", "PySpark", "dbt", "Airflow", "SQL", "Cloud"],
   },
+
   {
-    organization: "PUC Minas",
-    role: { pt: "Bacharelado em Engenharia de Software", en: "B.Sc. in Software Engineering" },
-    period: { pt: "Jan 2025 – Dez 2028", en: "Jan 2025 – Dec 2028" },
-    current: true,
-    description: {
-      pt: ["Graduação em andamento com foco em desenvolvimento web, arquitetura de software e boas práticas de engenharia."],
-      en: ["Ongoing degree focused on web development, software architecture and solid engineering practices."],
+    organization: "Colégio COTEMIG",
+    role: {
+      pt: "Monitora / Assistente de Ensino Voluntária",
+      en: "Volunteer Teaching Assistant",
     },
-  },
-  {
-    organization: "Mera",
-    role: { pt: "Automation Developer", en: "Automation Developer" },
-    period: { pt: "Jun 2024 – Nov 2025", en: "Jun 2024 – Nov 2025" },
-    current: false,
+    period: {
+      pt: "Aug 2024 – Dez 2024",
+      en: "Aug 2024 – Dec 2024",
+    },
     description: {
       pt: [
-        "Estruturação integral de demandas técnicas: da definição dos requisitos à implementação completa.",
-        "Construção de pipelines de dados com Python (Pandas) e workflows orquestrados por Apache Airflow.",
-        "Automação de rotinas operacionais e geração de insights com dados estruturados em MySQL.",
-        "Criação de aplicações serverless com AWS Lambda para soluções escaláveis e eficientes.",
+        "Como aluna do COTEMIG, atuei como voluntária na iniciativa Code Club, ensinando fundamentos de programação para crianças e adolescentes por meio de atividades práticas. Essa experiência contribuiu diretamente para o aprimoramento das minhas habilidades de comunicação, didática e adaptabilidade.",
       ],
       en: [
-        "Owned technical demands end to end: from requirements definition to full implementation.",
-        "Built data pipelines with Python (Pandas) and workflows orchestrated by Apache Airflow.",
-        "Automated operational routines and generated insights from structured data in MySQL.",
-        "Created serverless applications with AWS Lambda for scalable, efficient solutions.",
+        "As a COTEMIG student, I volunteered in a Code Club initiative, teaching children and teenagers the fundamentals of programming through hands-on activities. This experience helped me develop my communication, teaching, and adaptability skills.",
       ],
-    },
-    stack: ["Python", "Pandas", "Airflow", "MySQL", "AWS Lambda", "Automation Anywhere"],
-  },
-  {
-    organization: "SET Informática",
-    role: { pt: "Suporte Técnico", en: "Technical Support" },
-    period: { pt: "Mar 2023 – Jun 2024", en: "Mar 2023 – Jun 2024" },
-    current: false,
-    description: {
-      pt: [
-        "Atendimento a usuários, manutenção preventiva/corretiva e configuração de sistemas.",
-        "Administração de redes locais (LAN) com testes, diagnósticos e documentações.",
-        "Contato com desenvolvimento em PHP para automações e ajustes em sistemas internos.",
-      ],
-      en: [
-        "User support, preventive/corrective maintenance and system configuration.",
-        "Local network (LAN) administration with testing, diagnostics and documentation.",
-        "Exposure to PHP development for automations and internal system adjustments.",
-      ],
-    },
-    stack: ["Redes / LAN", "PHP", "Suporte TI"],
-  },
-  {
-    organization: "COTEMIG — Colégio e Faculdade",
-    role: { pt: "Técnico em Tecnologia da Informação", en: "Technical Degree in Information Technology" },
-    period: { pt: "Jan 2022 – Dez 2024", en: "Jan 2022 – Dec 2024" },
-    current: false,
-    description: {
-      pt: ["Formação técnica com base em redes, suporte e fundamentos de desenvolvimento de sistemas."],
-      en: ["Technical program covering networking, support and software development fundamentals."],
     },
   },
 ];
